@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+data/raw/*.parquet
+data/raw/*.ndjson
+warehouse/*.duckdb
+warehouse/*.wal
+ml/model/
+dbt/target/
+dbt/logs/
+airflow/logs/
+.venv/
+spark-warehouse/
+metastore_db/

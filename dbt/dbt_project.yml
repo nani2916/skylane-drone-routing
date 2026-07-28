@@ -1,0 +1,14 @@
+name: 'skylane'
+version: '1.0.0'
+config-version: 2
+profile: 'skylane'
+model-paths: ["models"]
+clean-targets: ["target", "dbt_packages"]
+models:
+  skylane:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
+vars:
+  step_seconds: 5

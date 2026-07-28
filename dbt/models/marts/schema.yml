@@ -1,0 +1,8 @@
+version: 2
+models:
+  - name: fct_sorties
+    columns: [{name: mission_id, tests: [unique, not_null]}]
+  - name: dim_assets
+    columns: [{name: asset_id, tests: [unique, not_null]}]
+  - name: fct_conflicts
+    columns: [{name: conflict_id, tests: [unique, not_null]}]

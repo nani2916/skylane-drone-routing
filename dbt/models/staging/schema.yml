@@ -1,0 +1,10 @@
+version: 2
+models:
+  - name: stg_missions
+    columns: [{name: mission_id, tests: [unique, not_null]}]
+  - name: stg_assets
+    columns: [{name: asset_id, tests: [unique, not_null]}]
+  - name: stg_incidents
+    columns: [{name: incident_id, tests: [unique, not_null]}]
+  - name: stg_conflicts
+    columns: [{name: conflict_id, tests: [unique, not_null]}]

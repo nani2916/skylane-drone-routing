@@ -1,0 +1,9 @@
+# export DBT_PROFILES_DIR=$(pwd) so dbt finds this file.
+skylane:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../warehouse/skylane.duckdb
+      schema: analytics
+      threads: 4
